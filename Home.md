@@ -6,3 +6,4 @@ Most of the features of my theme will be documented here, feel free to propose a
 - Note object customisations
 - Plugin Integrations
 - Miscellaneous Features
+- [Cool snippets I recommend](https://github.com/AnubisNekhet/AnuPpuccin/wiki/Snippets)
